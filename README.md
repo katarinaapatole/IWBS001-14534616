@@ -3,7 +3,7 @@
 
 **Name:** Katarinaa Patole /
 **Class:** 10am Monday /
-**Client:** Client B: North Sydney Community Garden 
+**Client:** not sure yet
 
 Possible Clients:
 - Client B: North Sydney Community Garden
