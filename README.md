@@ -3,9 +3,7 @@
 
 **Name:** Katarinaa Patole /
 **Class:** 10am Monday /
-**Client:** Client B: North Sydney Community Garden 
+**Client:** Client B: North Sydney Community Garden (Locked in)
 
-Possible Clients:
-- Client B: North Sydney Community Garden
-- Client C: Thread & Needle
-- Client A: The Corner Cafe
+- This repo holds all my client website project
+- [UTS College] (https://www.utscollege.edu.au)
