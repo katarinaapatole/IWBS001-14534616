@@ -5,3 +5,13 @@ color: #1a1a1a
 background-color: #dcefd2
 margin: 0px;
 }
+h1, h2 {
+  font-size: 16pt;
+  color: #14532d;
+}
+h2{
+  border-bottom: 3px #14532d solid;
+  padding: 6px;
+  margin-top: 40px;
+}
+
