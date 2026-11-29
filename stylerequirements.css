@@ -1,8 +1,8 @@
 body { 
 font-family: Arial, sans-serif;
 font-size: 16pt;
-color: #1a1a1a
-background-color: #dcefd2
+color: #1a1a1a;
+background-color: #f4f8f1;
 margin: 0px;
 }
 h1, h2 {
@@ -14,4 +14,24 @@ h2{
   padding: 6px;
   margin-top: 40px;
 }
+
+p, li{
+  font-size: 14pt;
+}
+
+A { 
+  color: #0b4a1f;
+  text-decoration: underline;
+}
+A:hover{
+  backround-color: #dcefd2;
+}
+img {
+  width: 100%
+}
+header {
+  backround-color: #14532d:
+padding: 10ppx 5px 2px 5px;
+}
+
 
