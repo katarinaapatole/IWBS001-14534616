@@ -34,4 +34,24 @@ header {
 padding: 10ppx 5px 2px 5px;
 }
 
+.menubutton{
+  float: left;
+  width: 25%;
+  margin: 0px;
+}
+.menubutton A{
+  display: block;
+  width: 90%;
+  margin-left: 2%
+  margin-bottom: 8px;
+  padding: 10px 2px;
+color: #ffffff;
+font-weight: bold;
+text-align: centre;
+border: 2px #ffffff solid;
+}
+
+
+
+
 
