@@ -278,7 +278,8 @@ footer A:hover {
 }
 
 #mapside {
-  margin-top: 20px;
+  width: 60%;
+  margin: 20px auto 0px auto;
 }
 
 #mapside img {
@@ -310,5 +311,9 @@ footer A:hover {
     float: none;
     width: 100%;
     margin-top: 0px;
+  }
+
+    #mapside {
+    width: 100%;
   }
 }
