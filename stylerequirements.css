@@ -98,13 +98,13 @@ border-radius: 10px;
   text-align: center;
 }
 
-#herocard .joinbutton A {
+#welcome .joinbutton A {
   width: 80%;
   margin-left: 8%;
   padding: 12px;
 }
 
-.herobuttons A {
+.welcome A {
   display: inline-block;
   margin: 6px;
   padding: 12px 24px;
@@ -114,24 +114,24 @@ border-radius: 10px;
   border-radius: 10px;
 }
 
-.herobuttons A.primary {
+.welcome A.primary {
   background-color: #2F5D45;
   color: #ffffff;
   border: 2px #2F5D45 solid;
 }
 
-.herobuttons A.primary:hover {
+.welcome A.primary:hover {
   background-color: #244A37;
   color: #ffffff;
 }
 
-.herobuttons A.secondary {
+.welcome A.secondary {
   background-color: #FBEFC4;
   color: #1F3A2B;
   border: 2px #2F5D45 solid;
 }
 
-.herobuttons A.secondary:hover {
+.welcome A.secondary:hover {
   background-color: #ffffff;
   color: #1F3A2B;
 }
