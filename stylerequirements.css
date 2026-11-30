@@ -71,29 +71,29 @@ border-radius: 10px;
 #banner {
   background-image: url(wisteriatunnel.jpg);
   background-size: cover;
-  background-position: centre;
+  background-position: center;
   border-bottom: 4px #1F3A2B solid;
-  padding: 20px 5% 20px 5%;
-  text-align: centre;
+  padding: 40px 5% 120px 5%;
+  text-align: center;
 }
 #bannername {
   display: inline-block;
   margin: 0px;
-  padding: 12px 30px;
+  padding: 10px 30px;
   background-color: #FBEFC4;
   color: #1F3A2B;
   font-family: Georgia, serif;
-  font-size: 16pt;
+  font-size: 32pt;
   font-weight: bold;
   text-align: center;
   border: 4px #1F3A2B solid;
-  border-radius: 18px;
+  border-radius: 14px;
 }
 #herocard {
   background-color: #F5FAF6;
   max-width: 640px;
   margin: 20px auto 0px auto;
-  padding: 5px 20px 10px 20px;
+  padding: 10px 25px 15px 25px;
   border-radius: 16px;
   text-align: center;
 }
@@ -102,6 +102,38 @@ border-radius: 10px;
   width: 80%;
   margin-left: 8%;
   padding: 12px;
+}
+
+.herobuttons A {
+  display: inline-block;
+  margin: 6px;
+  padding: 12px 24px;
+  font-size: 14pt;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 10px;
+}
+
+.herobuttons A.primary {
+  background-color: #2F5D45;
+  color: #ffffff;
+  border: 2px #2F5D45 solid;
+}
+
+.herobuttons A.primary:hover {
+  background-color: #244A37;
+  color: #ffffff;
+}
+
+.herobuttons A.secondary {
+  background-color: #FBEFC4;
+  color: #1F3A2B;
+  border: 2px #2F5D45 solid;
+}
+
+.herobuttons A.secondary:hover {
+  background-color: #ffffff;
+  color: #1F3A2B;
 }
 
 .workingbee {
@@ -214,7 +246,15 @@ footer A:hover {
   background-color: #FBEFC4;
   color: #1F3A2B;
 }
-
+@media (max-width: 700px) {
+  #bannername {
+    font-size: 18pt;
+    padding: 10px 15px;
+  }
+  #banner {
+    padding: 25px 5% 60px 5%;
+  }
+}
 
 
 
