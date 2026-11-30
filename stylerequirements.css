@@ -1,46 +1,52 @@
-body { 
-font-family: Arial, sans-serif;
-font-size: 16pt;
-color: #1F3A2B;
-background-color: #E4F0E6;
-margin: 0px;
+body {
+  font-family: Arial, sans-serif;
+  font-size: 14pt;
+  color: #1F3A2B;
+  background-color: #E4F0E6;
+  margin: 0px;
 }
+
 h1, h2 {
-  font-family: Georgie, serif;
+  font-family: Georgia, serif;
   font-size: 16pt;
   color: #1F3A2B;
 }
-h2{
+
+h2 {
   border-bottom: 4px #C5E0C9 solid;
   padding: 6px;
   margin-top: 40px;
 }
 
-p, li{
+p, li {
   font-size: 14pt;
 }
 
-A { 
-  color: #244A37
+A {
+  color: #244A37;
   text-decoration: underline;
 }
-A:hover{
-  background-color: #FB2FC4;
-  color: #1F3A2B
-}
-img {
-  width: 100%
-}
-header {
-  background-color: #2F5D45:
-padding: 10ppx 5px 2px 5px;
+
+A:hover {
+  background-color: #FBEFC4;
+  color: #1F3A2B;
 }
 
-.menubutton{
+img {
+  width: 100%;
+}
+
+header {
+  background-color: #2F5D45;
+  padding: 10px 5px 2px 5px;
+}
+
+.menubutton {
   float: left;
   width: 25%;
   margin: 0px;
 }
+
 .menubutton A {
   display: block;
   width: 90%;
@@ -55,6 +61,7 @@ padding: 10ppx 5px 2px 5px;
   border: 3px #1F3A2B solid;
   border-radius: 10px;
 }
+
 .menubutton A:hover {
   background-color: #ffffff;
   color: #000000;
@@ -63,8 +70,9 @@ padding: 10ppx 5px 2px 5px;
 .menubutton A.current {
   background-color: #ffffff;
 }
-.clear{
-  clear:both;
+
+.clear {
+  clear: both;
 }
 
 #banner {
@@ -75,6 +83,7 @@ padding: 10ppx 5px 2px 5px;
   padding: 40px 5% 120px 5%;
   text-align: center;
 }
+
 #bannername {
   display: inline-block;
   margin: 0px;
@@ -105,38 +114,6 @@ padding: 10ppx 5px 2px 5px;
   padding: 12px;
 }
 
-.welcome A {
-  display: inline-block;
-  margin: 6px;
-  padding: 12px 24px;
-  font-size: 14pt;
-  font-weight: bold;
-  text-decoration: none;
-  border-radius: 10px;
-}
-
-.welcome A.primary {
-  background-color: #2F5D45;
-  color: #ffffff;
-  border: 2px #2F5D45 solid;
-}
-
-.welcome A.primary:hover {
-  background-color: #244A37;
-  color: #ffffff;
-}
-
-.welcome A.secondary {
-  background-color: #FBEFC4;
-  color: #1F3A2B;
-  border: 2px #2F5D45 solid;
-}
-
-.welcome A.secondary:hover {
-  background-color: #ffffff;
-  color: #1F3A2B;
-}
-
 .workingbee {
   background-color: #2F5D45;
   color: #ffffff;
@@ -144,9 +121,11 @@ padding: 10ppx 5px 2px 5px;
   border-radius: 12px;
   padding: 5px 20px;
 }
+
 .workingbee p {
   color: #ffffff;
 }
+
 #page {
   background-color: #F5FAF6;
   margin-top: 25px;
@@ -247,6 +226,7 @@ footer A:hover {
   background-color: #FBEFC4;
   color: #1F3A2B;
 }
+
 @media (max-width: 700px) {
   #bannername {
     font-size: 18pt;
@@ -256,7 +236,3 @@ footer A:hover {
     padding: 25px 5% 60px 5%;
   }
 }
-
-
-
-
