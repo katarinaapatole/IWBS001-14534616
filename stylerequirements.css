@@ -1,5 +1,5 @@
 body {
-  font-family: Arial, sans-serif;
+font-family: "Times New Roman", serif;
   font-size: 14pt;
   color: #1F3A2B;
   background-color: #E4F0E6;
@@ -7,7 +7,7 @@ body {
 }
 
 h1, h2 {
-  font-family: Georgia, serif;
+  font-family: "Times New Roman", serif;
   font-size: 16pt;
   color: #1F3A2B;
 }
@@ -90,7 +90,7 @@ header {
   padding: 10px 30px;
   background-color: #FBEFC4;
   color: #1F3A2B;
-  font-family: Georgia, serif;
+  font-family: "Times New Roman", serif;
   font-size: 32pt;
   font-weight: bold;
   text-align: center;
@@ -182,7 +182,7 @@ header {
 }
 
 .big {
-  font-family: Georgia, serif;
+  font-family: "Times New Roman", serif;
   font-size: 16pt;
   font-weight: bold;
 }
@@ -202,7 +202,7 @@ header {
 }
 
 .price {
-  font-family: Georgia, serif;
+  font-family: "Times New Roman", serif;
   font-size: 16pt;
   font-weight: bold;
 }
@@ -231,18 +231,58 @@ footer A:hover {
   font-size: 16pt;
 }
 
-#mapside {
+.nextone {
+  font-weight: bold;
+}
+
+.wide {
+  margin-left: 10%;
+  margin-right: 10%;
+}
+
+.baritem {
+  float: left;
+  margin: 0px 30px 0px 0px;
+}
+
+#findtext {
   float: left;
   width: 45%;
 }
 
-#address {
+#findtext h2 {
+  border-bottom: none;
+  margin-top: 10px;
+}
+
+#details {
   float: right;
   width: 50%;
 }
 
-.nextone {
+.row {
+  clear: both;
+}
+
+.label {
+  float: left;
+  width: 30%;
+  margin: 8px 0px;
   font-weight: bold;
+}
+
+.value {
+  float: left;
+  width: 68%;
+  margin: 8px 0px;
+}
+
+#mapside {
+  margin-top: 20px;
+}
+
+#mapside img {
+  border-radius: 12px;
 }
 
 @media (max-width: 700px) {
@@ -253,12 +293,22 @@ footer A:hover {
   #banner {
     padding: 25px 5% 60px 5%;
   }
-  #mapside {
+  #findtext {
     float: none;
     width: 100%;
   }
-  #address {
+  #details {
     float: none;
     width: 100%;
+  }
+  .label {
+    float: none;
+    width: 100%;
+    margin-bottom: 0px;
+  }
+  .value {
+    float: none;
+    width: 100%;
+    margin-top: 0px;
   }
 }
