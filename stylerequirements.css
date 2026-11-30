@@ -231,10 +231,6 @@ footer A:hover {
   font-size: 16pt;
 }
 
-#address {
-  float: right;
-  width: 45%;
-}
 
 @media (max-width: 700px) {
   #bannername {
@@ -243,5 +239,9 @@ footer A:hover {
   }
   #banner {
     padding: 25px 5% 60px 5%;
+  }
+  #address {
+    float: right;
+    width: 45%;
   }
 }
