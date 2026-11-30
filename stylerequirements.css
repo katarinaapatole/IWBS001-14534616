@@ -286,6 +286,28 @@ footer A:hover {
   border-radius: 12px;
 }
 
+#contact {
+  background-color: #FBEFC4;
+  margin-top: 25px;
+  padding: 10px 25px 20px 25px;
+  border-radius: 16px;
+}
+
+#contact h2 {
+  border-bottom: none;
+  margin-top: 10px;
+}
+
+#emailbox A {
+  display: inline-block;
+  padding: 10px 14px;
+  background-color: #F5FAF6;
+  color: #1F3A2B;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 10px;
+}
+
 @media (max-width: 700px) {
   #bannername {
     font-size: 18pt;
