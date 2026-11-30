@@ -240,6 +240,50 @@ footer A:hover {
   float: right;
   width: 50%;
 }
+
+#dates {
+  margin-top: 10px;
+}
+
+.datebox {
+  float: left;
+  width: 17%;
+  margin-right: 2%;
+  margin-bottom: 10px;
+  padding: 5px;
+  background-color: #FBEFC4;
+  color: #1F3A2B;
+  text-align: center;
+  border: 3px #1F3A2B solid;
+  border-radius: 12px;
+}
+
+.datebox p {
+  margin: 4px 0px;
+}
+
+.day {
+  font-family: Georgia, serif;
+  font-size: 16pt;
+  font-weight: bold;
+}
+
+.nextdate {
+  background-color: #2F5D45;
+  color: #ffffff;
+}
+
+.nextdate p {
+  color: #ffffff;
+}
+
+#bring {
+  background-color: #ffffff;
+  border: 2px #C5E0C9 solid;
+  border-radius: 14px;
+  padding: 5px 20px;
+}
+
 @media (max-width: 700px) {
   #bannername {
     font-size: 18pt;
@@ -255,5 +299,8 @@ footer A:hover {
   #address {
     float: none;
     width: 100%;
+  }
+  .datebox {
+    width: 40%;
   }
 }
