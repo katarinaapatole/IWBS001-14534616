@@ -227,6 +227,10 @@ footer A:hover {
   color: #1F3A2B;
 }
 
+#welcome p {
+  font-size: 16pt;
+}
+
 @media (max-width: 700px) {
   #bannername {
     font-size: 18pt;
