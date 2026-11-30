@@ -76,21 +76,23 @@ border-radius: 10px;
   padding: 20px 5% 20px 5%;
   text-align: centre;
 }
-#bannername{
+#bannername {
+  display: inline-block;
   margin: 0px;
-  padding: 12px;
+  padding: 12px 30px;
   background-color: #FBEFC4;
-  color: #1FEA2B;
+  color: #1F3A2B;
   font-family: Georgia, serif;
   font-size: 16pt;
   font-weight: bold;
-  text-align: centre;
+  text-align: center;
   border: 4px #1F3A2B solid;
   border-radius: 18px;
 }
 #herocard {
   background-color: #F5FAF6;
-  margin: 20px 5% 0px 5%;
+  max-width: 640px;
+  margin: 20px auto 0px auto;
   padding: 5px 20px 10px 20px;
   border-radius: 16px;
   text-align: center;
