@@ -231,6 +231,11 @@ footer A:hover {
   font-size: 16pt;
 }
 
+#address {
+  float: right;
+  width: 45%;
+}
+
 @media (max-width: 700px) {
   #bannername {
     font-size: 18pt;
