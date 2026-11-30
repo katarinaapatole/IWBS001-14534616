@@ -1,16 +1,17 @@
 body { 
 font-family: Arial, sans-serif;
 font-size: 16pt;
-color: #1a1a1a;
-background-color: #f4f8f1;
+color: #1F3A2B;
+background-color: #E4F0E6;
 margin: 0px;
 }
 h1, h2 {
+  font-family: Georgie, serif;
   font-size: 16pt;
-  color: #14532d;
+  color: #1F3A2B;
 }
 h2{
-  border-bottom: 3px #14532d solid;
+  border-bottom: 4px #C5E0C9 solid;
   padding: 6px;
   margin-top: 40px;
 }
@@ -20,17 +21,18 @@ p, li{
 }
 
 A { 
-  color: #0b4a1f;
+  color: #244A37
   text-decoration: underline;
 }
 A:hover{
-  backround-color: #dcefd2;
+  backround-color: #FB2FC4;
+  color: #1F3A2B
 }
 img {
   width: 100%
 }
 header {
-  backround-color: #14532d:
+  backround-color: #2F5D45:
 padding: 10ppx 5px 2px 5px;
 }
 
@@ -48,7 +50,167 @@ padding: 10ppx 5px 2px 5px;
 color: #ffffff;
 font-weight: bold;
 text-align: centre;
-border: 2px #ffffff solid;
+text-decoration: none;
+border: 3px #2F5D45 solid;
+border-radius: 10px;
+  
+}
+.menubutton A:hover{
+  background-color: #244A37;
+  color: #ffffff;
+  border: 3px #FBEFC4 solid;
+}
+.menubutton A.current{
+  border-botton: 4px #FBEFC4 solid;
+}
+
+.clear{
+  clear:both;
+}
+
+#banner {
+  background-image: url(wisteriatunnel.jpg);
+  background-size: cover;
+  background-position: centre;
+  border-bottom: 4px #1F3A2B solid;
+  padding: 20px 5% 20px 5%;
+  text-align: centre;
+}
+#bannername{
+  margin: 0px;
+  padding: 12px;
+  background-color: #FBEFC4;
+  color: #1FEA2B;
+  font-family: Georgia, serif;
+  font-size: 16pt;
+  font-weight: bold;
+  text-align: centre;
+  border: 4px #1F3A2B solid;
+  border-radius: 18px;
+}
+#herocard {
+  background-color: #F5FAF6;
+  margin: 20px 5% 0px 5%;
+  padding: 5px 20px 10px 20px;
+  border-radius: 16px;
+  text-align: center;
+}
+
+#herocard .joinbutton A {
+  width: 80%;
+  margin-left: 8%;
+  padding: 12px;
+}
+
+.workingbee {
+  background-color: #2F5D45;
+  color: #ffffff;
+  font-weight: bold;
+  border-radius: 12px;
+  padding: 5px 20px;
+}
+.workingbee p {
+  color: #ffffff;
+}
+#page {
+  background-color: #F5FAF6;
+  margin-top: 25px;
+  margin-bottom: 25px;
+  margin-left: 10%;
+  margin-right: 10%;
+  padding: 10px 20px 30px 20px;
+  border: 2px #C5E0C9 solid;
+  border-radius: 16px;
+}
+
+.joinbutton A {
+  display: block;
+  width: 96%;
+  padding: 16px;
+  background-color: #2F5D45;
+  color: #ffffff;
+  font-size: 16pt;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  border: 3px #2F5D45 solid;
+  border-radius: 10px;
+}
+
+.joinbutton A:hover {
+  background-color: #244A37;
+  color: #ffffff;
+  border: 3px #FBEFC4 solid;
+}
+
+.photo {
+  background-color: #ffffff;
+  border: 2px #C5E0C9 solid;
+  border-radius: 14px;
+  padding: 8px;
+  margin-bottom: 20px;
+}
+
+.photo p {
+  font-weight: bold;
+  margin: 8px 0px 0px 0px;
+  padding: 4px;
+}
+
+#nextbee {
+  background-color: #FBEFC4;
+  color: #1F3A2B;
+  border: 4px #1F3A2B solid;
+  border-radius: 16px;
+  padding: 5px 20px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.big {
+  font-family: Georgia, serif;
+  font-size: 16pt;
+  font-weight: bold;
+}
+
+.fee {
+  border-radius: 14px;
+  padding: 5px 20px;
+  margin-bottom: 14px;
+}
+
+.concession {
+  background-color: #DCEBF3;
+}
+
+.fullprice {
+  background-color: #F8E1D2;
+}
+
+.price {
+  font-family: Georgia, serif;
+  font-size: 16pt;
+  font-weight: bold;
+}
+
+footer {
+  background-color: #244A37;
+  color: #E4F0E6;
+  padding: 15px;
+}
+
+footer p {
+  color: #E4F0E6;
+}
+
+footer A {
+  color: #FBEFC4;
+  font-weight: bold;
+}
+
+footer A:hover {
+  background-color: #FBEFC4;
+  color: #1F3A2B;
 }
 
 
