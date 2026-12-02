@@ -342,6 +342,11 @@ footer A:hover {
 #datestable td.nextone {
   background-color: #FBEFC4;
 }
+
+.bigphoto {
+  width: 42%;
+  margin-right: 4%;
+}
 @media (max-width: 700px) {
   #bannername {
     font-size: 18pt;
