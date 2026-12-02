@@ -188,9 +188,17 @@ header {
 }
 
 .fee {
-  border-radius: 14px;
-  padding: 5px 20px;
+  float: left;
+  width: 25%;
+  margin-right: 2%;
   margin-bottom: 14px;
+  padding: 5px 20px;
+  border-radius: 14px;
+}
+
+.fee p {
+  font-weight: bold;
+  margin: 6px 0px;
 }
 
 .concession {
@@ -337,5 +345,10 @@ footer A:hover {
 
     #mapside {
     width: 100%;
+  }
+    .fee {
+    float: none;
+    width: auto;
+    margin-right: 0px;
   }
 }
