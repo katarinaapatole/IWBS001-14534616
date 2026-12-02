@@ -318,7 +318,29 @@ footer A:hover {
   text-decoration: none;
   border-radius: 10px;
 }
+#datestable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+  text-align: center;
+}
 
+#datestable th {
+  background-color: #2F5D45;
+  color: #ffffff;
+  padding: 10px;
+  border: 2px #2F5D45 solid;
+}
+
+#datestable td {
+  background-color: #ffffff;
+  padding: 12px 5px;
+  border: 2px #C5E0C9 solid;
+}
+
+#datestable td.nextone {
+  background-color: #FBEFC4;
+}
 @media (max-width: 700px) {
   #bannername {
     font-size: 18pt;
