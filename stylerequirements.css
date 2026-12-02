@@ -163,6 +163,9 @@ header {
   border-radius: 14px;
   padding: 8px;
   margin-bottom: 20px;
+  float: left;
+  width: 20%;
+  margin-right: 3%
 }
 
 .photo p {
