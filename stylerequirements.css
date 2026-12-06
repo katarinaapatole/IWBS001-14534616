@@ -1,6 +1,6 @@
 body {
 font-family: "Times New Roman", serif;
-  font-size: 14pt;
+  font-size: 16px;
   color: #1F3A2B;
   background-color: #E4F0E6;
   margin: 0px;
@@ -8,7 +8,7 @@ font-family: "Times New Roman", serif;
 
 h1, h2 {
   font-family: "Times New Roman", serif;
-  font-size: 16pt;
+  font-size: 18pt;
   color: #1F3A2B;
 }
 
@@ -19,7 +19,7 @@ h2 {
 }
 
 p, li {
-  font-size: 14pt;
+  font-size: 16pt;
 }
 
 A {
@@ -186,7 +186,7 @@ header {
 
 .big {
   font-family: "Times New Roman", serif;
-  font-size: 16pt;
+  font-size: 18pt;
   font-weight: bold;
 }
 
@@ -239,7 +239,7 @@ footer A:hover {
 }
 
 #welcome p {
-  font-size: 16pt;
+  font-size: 18px;
 }
 
 .nextone {
